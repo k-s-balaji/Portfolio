@@ -292,6 +292,22 @@ html[data-theme="dark"] .cta{border-color:#26334a;background:radial-gradient(600
 html[data-theme="dark"] .footer{color:#6f7b90}
 html[data-theme="dark"] .blob{opacity:.16}
 html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
+
+/* smaller profile photo */
+.photo-wrap{width:min(100%,300px)}
+.photo img{aspect-ratio:1/1.12}
+@media(max-width:560px){.photo-wrap{width:min(78%,250px)}}
+
+/* professional circular portrait */
+@keyframes spin{to{rotate:360deg}}
+.photo-wrap{width:min(100%,300px);aspect-ratio:1;border-radius:50%}
+.photo-wrap:before{border-radius:50%;inset:-6px;opacity:.3}
+.photo-wrap:after{inset:-18px;right:auto;bottom:auto;width:auto;height:auto;border-radius:50%;border:1.5px dashed rgba(47,125,246,.4);background:none;-webkit-mask:none;mask:none;animation:spin 40s linear infinite}
+.photo{height:100%;border-radius:50%;padding:5px;overflow:hidden;transform:none;box-shadow:0 24px 60px rgba(47,125,246,.25)}
+.photo:hover{transform:none}
+.photo img{width:100%;height:100%;aspect-ratio:1;border-radius:50%;object-position:center 15%;transform:none;transition:transform .6s}
+.photo:hover img{transform:scale(1.06)}
+@media(max-width:560px){.photo-wrap{width:min(68%,230px)}}
 </style>
 <script>try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
