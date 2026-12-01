@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-<meta name="description" content="Balaji K S — B.Tech IT graduate skilled in Python, SQL and machine learning, with applied projects and an IEEE publication."/>
-<title>Balaji K S — IT Graduate | Python · ML · Data</title>
+<meta name="description" content="Balaji K S — B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication."/>
+<title>Balaji K S — B.Tech IT Graduate</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 <style>
@@ -38,104 +38,102 @@ a{color:inherit;text-decoration:none}
 .icon-btn svg,.pill svg{width:18px;height:18px;fill:currentColor}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;min-height:calc(100vh - 72px);padding:60px 0 80px}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center;min-height:calc(100vh - 72px);padding:60px 0 80px}
 .status{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(47,125,246,.3);background:rgba(47,125,246,.08);color:#1d4ed8;font-size:12px;font-weight:600;padding:7px 14px;border-radius:999px}
 .status i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
 .hero h1{font-size:clamp(44px,6.4vw,82px);line-height:1.02;letter-spacing:-.045em;margin:22px 0 14px;font-weight:800}
 .role{font-size:clamp(17px,2vw,22px);font-weight:600;color:#1e293b;margin:0 0 18px}
 .role span{color:var(--a)}
-.hero-text{max-width:560px;color:var(--muted);font-size:17px}
+.hero-text{max-width:600px;color:var(--muted);font-size:17px}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:32px 0 0}
 .hero-socials{display:flex;gap:10px;margin-left:6px}
-.photo-wrap{position:relative;justify-self:center;width:min(100%,400px)}
-.photo-wrap:before{content:"";position:absolute;inset:-3px;border-radius:36px;background:var(--grad);opacity:.28;filter:blur(26px)}
-.photo{position:relative;border-radius:34px;padding:3px;background:var(--grad)}
-.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:31px;background:#e2e8f0}
-@keyframes float{50%{transform:translateY(-9px)}}
+
+/* portrait */
+.photo-wrap{position:relative;justify-self:center;width:min(100%,330px);aspect-ratio:1;border-radius:50%}
+.photo-wrap:before{content:"";position:absolute;inset:-6px;border-radius:50%;background:var(--grad);background-size:200% 200%;opacity:.3;filter:blur(26px)}
+.photo{position:relative;height:100%;border-radius:50%;padding:5px;overflow:hidden;background:var(--grad);
+ box-shadow:0 24px 60px rgba(47,125,246,.25),0 0 0 18px rgba(47,125,246,.07),0 0 0 44px rgba(47,125,246,.035)}
+.photo img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;object-position:center 15%;border-radius:50%;background:#e2e8f0;transition:transform .6s}
+.photo:hover img{transform:scale(1.06)}
 
 /* sections */
 .section{padding:110px 0}
 .eyebrow{font-size:12px;letter-spacing:.18em;font-weight:700;color:var(--a);margin:0}
+.eyebrow:before{content:"";display:inline-block;width:28px;height:2px;margin-right:10px;vertical-align:middle;background:var(--grad);border-radius:2px}
 .section-head{margin-bottom:48px;max-width:760px}
 .section-head h2{font-size:clamp(34px,4.6vw,56px);line-height:1.05;letter-spacing:-.04em;margin:10px 0 0;font-weight:800}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
 .about-lead{font-size:clamp(20px,2.4vw,27px);line-height:1.45;font-weight:500;margin:0}
 .about-copy{color:var(--muted)}
 .skill-group{margin-top:24px}
-.skill-group h4{margin:0 0 10px;font-size:12px;letter-spacing:.14em;color:#64748b}
+.skill-group h4{margin:0 0 10px;font-size:12px;letter-spacing:.14em;color:#64748b;display:flex;align-items:center;gap:10px}
+.skill-group h4:after{content:"";flex:1;height:1px;background:var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;font-size:12.5px;color:#334155;transition:.22s}
-.chips span:hover{color:var(--a);border-color:var(--a);transform:translateY(-2px)}
+.chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;font-size:12.5px;color:#334155;transition:.22s;box-shadow:0 2px 8px rgba(15,23,42,.04)}
+.chips span:hover{color:var(--a);border-color:var(--a);transform:translateY(-2px);background:rgba(47,125,246,.06)}
 
 /* project cards */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.card{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
-.card:before{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 100% 0,rgba(47,125,246,.10),transparent 70%);opacity:0;transition:opacity .3s}
-.card:hover{transform:translateY(-8px);border-color:rgba(47,125,246,.5);box-shadow:0 22px 50px rgba(30,64,175,.14)}
+.card{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,#fff,#f6f9ff);border:1px solid var(--line);border-radius:26px;padding:34px;overflow:hidden;box-shadow:0 8px 28px rgba(15,23,42,.05);transition:transform .25s ease-out,border-color .3s,box-shadow .3s}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,100%) var(--my,0%),rgba(47,125,246,.13),transparent 60%);opacity:0;transition:opacity .3s}
+.card:after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .45s}
+.card:hover{transform:perspective(1000px) translateY(-8px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));border-color:rgba(47,125,246,.5);box-shadow:0 22px 50px rgba(30,64,175,.14)}
 .card:hover:before{opacity:1}
+.card:hover:after{transform:scaleX(1)}
 .card>*{position:relative}
+.idx{position:absolute;top:22px;right:28px;font-size:64px;line-height:1;font-weight:800;letter-spacing:-.05em;color:rgba(47,125,246,.09)}
 .tag{font-size:11px;letter-spacing:.14em;color:var(--a);font-weight:700;margin:0 0 12px}
 .card h3{font-size:26px;line-height:1.2;letter-spacing:-.02em;margin:0 0 20px}
 .pb{margin:0 0 14px;color:var(--muted);font-size:14.5px}
 .pb b{display:block;font-size:11px;letter-spacing:.14em;color:#0f172a;margin-bottom:3px}
 .metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 22px}
-.metric{border:1px solid var(--line);background:#fff;border-radius:14px;padding:12px 10px;text-align:center}
-.metric strong{display:block;font-size:19px;font-weight:800}
+.metric{border:1px solid var(--line);background:linear-gradient(180deg,#fff,#f1f6ff);border-radius:14px;padding:12px 10px;text-align:center;transition:transform .25s,border-color .25s,box-shadow .25s}
+.metric:hover{transform:translateY(-3px);border-color:rgba(47,125,246,.4);box-shadow:0 10px 22px rgba(47,125,246,.12)}
+.metric strong{display:inline-block;font-size:20px;font-weight:800;transition:transform .3s}
+.metric:hover strong{transform:scale(1.12)}
 .metric small{font-size:10.5px;color:var(--muted);line-height:1.3;display:block}
-.card .chips{margin-top:auto}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
-.pill{background:#fff;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:700;transition:.22s}
+.pts{margin:0 0 18px;padding-left:18px;color:var(--muted);font-size:14.5px}.pts li{margin-bottom:8px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.pill{position:relative;overflow:hidden;background:#fff;display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:700;transition:.22s}
 .pill:hover{color:#fff;background:var(--grad);border-color:transparent;transform:translateY(-2px)}
+.pill:active,.btn:active{transform:scale(.96)}
 
 /* publication */
-.pub{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;background:linear-gradient(135deg,#eef4ff,#f4f1ff);border:1px solid #dbe3f5;border-radius:28px;padding:40px;transition:.3s}
+.pub{position:relative;overflow:hidden;display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center;background:linear-gradient(135deg,#eef4ff,#f4f1ff);border:1px solid #dbe3f5;border-radius:28px;padding:40px;box-shadow:0 8px 28px rgba(15,23,42,.05);transition:.3s}
+.pub:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,100%) var(--my,0%),rgba(109,92,240,.12),transparent 60%)}
+.pub>*{position:relative}
 .pub:hover{border-color:rgba(109,92,240,.5);transform:translateY(-5px);box-shadow:0 20px 46px rgba(79,70,229,.12)}
-.pub-score{text-align:center;padding:26px 30px;border-radius:22px;background:#fff;border:1px solid rgba(109,92,240,.28)}
+.pub-score{text-align:center;padding:26px 30px;border-radius:22px;background:#fff;border:1px solid rgba(109,92,240,.28);box-shadow:0 14px 34px rgba(109,92,240,.14);transition:transform .3s}
+.pub-score:hover{transform:translateY(-4px) rotate(-1.5deg)}
 .pub-score strong{display:block;font-size:46px;font-weight:800;line-height:1}
 .pub-score small{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 .pub h3{font-size:clamp(22px,2.6vw,30px);margin:0 0 12px;letter-spacing:-.02em}
 .pub p{color:var(--muted);margin:0}
+.pub .chips{margin-top:16px}
 
-/* timeline */
-.tl{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:30px;border:1px solid var(--line);border-radius:24px;padding:32px 36px;background:var(--card)}
-.tl span{color:var(--a);font-weight:700;font-size:14px}
+/* education */
+.tl{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:30px;border:1px solid var(--line);border-radius:24px;padding:32px 36px;background:linear-gradient(180deg,#fff,#f6f9ff);box-shadow:inset 4px 0 0 var(--a),0 8px 28px rgba(15,23,42,.05);transition:transform .3s,box-shadow .3s}
+.tl:hover{transform:translateY(-4px);box-shadow:inset 4px 0 0 var(--b),0 18px 40px rgba(47,125,246,.12)}
 .tl h3{margin:0 0 4px;font-size:24px}
 .tl p{margin:2px 0;color:var(--muted)}
+.tl .tl-date{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;white-space:nowrap;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:30px}
 .cgpa{display:inline-block;margin-top:12px;padding:5px 14px;border-radius:999px;background:rgba(47,125,246,.1);color:#1d4ed8;font-weight:700;font-size:13px}
 
 /* contact */
-.cta{text-align:center;border:1px solid #dbe3f5;border-radius:32px;padding:80px 28px;background:radial-gradient(600px 260px at 50% 0,rgba(47,125,246,.14),transparent 70%),linear-gradient(180deg,#f3f7ff,#f6f4ff)}
+.cta{position:relative;overflow:hidden;text-align:center;border:1px solid #dbe3f5;border-radius:32px;padding:80px 28px;background:radial-gradient(600px 260px at 50% 0,rgba(47,125,246,.14),transparent 70%),linear-gradient(180deg,#f3f7ff,#f6f4ff)}
+.cta:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(47,125,246,.25) 1.2px,transparent 1.2px);background-size:24px 24px;
+ -webkit-mask-image:radial-gradient(ellipse at center,#000 0,transparent 70%);mask-image:radial-gradient(ellipse at center,#000 0,transparent 70%)}
+.cta>*{position:relative}
 .cta h2{font-size:clamp(36px,5.6vw,68px);line-height:1.02;letter-spacing:-.045em;margin:14px 0;font-weight:800}
 .cta p{color:var(--muted);max-width:540px;margin:0 auto}
 .cta-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+.cta .btn-ghost:hover{background:#fff}
 .footer{padding:28px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#64748b;font-size:12.5px}
 .footer div{display:flex;gap:20px}
 .footer a:hover{color:var(--a)}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.reveal.visible{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
-@media(max-width:900px){
- .nav-links,.nav-cta{display:none}.menu-btn{display:block}
- .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#fff;padding:20px 24px;border-bottom:1px solid var(--line)}
- .hero{grid-template-columns:1fr;gap:50px;padding-top:40px;min-height:0}
- .about,.grid{grid-template-columns:1fr;gap:28px}
- .section{padding:80px 0}
- .pub{grid-template-columns:1fr;padding:28px}
- .tl{grid-template-columns:1fr;gap:6px;padding:26px}
-}
-@media(max-width:560px){
- .container{width:calc(100% - 28px)}
- .hero-actions .btn{flex:1;justify-content:center;padding:13px 16px}
- .hero-socials{margin:0;width:100%}
- .card{padding:26px 22px}.card h3{font-size:22px}
- .metrics{grid-template-columns:1fr 1fr 1fr;gap:8px}
- .footer{display:block}.footer div{margin-top:10px}
- .cta{padding:56px 18px}
-}
-
-/* ===== Polish pass ===== */
+/* polish */
 ::selection{background:rgba(47,125,246,.2)}
 body:before{content:"";position:absolute;top:0;left:0;right:0;height:760px;z-index:-1;pointer-events:none;
  background-image:radial-gradient(#c9d3e3 1.1px,transparent 1.1px);background-size:26px 26px;
@@ -144,63 +142,15 @@ body:before{content:"";position:absolute;top:0;left:0;right:0;height:760px;z-ind
 .nav-links a:after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--grad);border-radius:2px;transition:width .3s}
 .nav-links a:hover:after,.nav-links a.active:after{width:100%}
 .nav-links a.active{color:var(--a)}
-.eyebrow:before{content:"";display:inline-block;width:28px;height:2px;margin-right:10px;vertical-align:middle;background:var(--grad);border-radius:2px}
 .hero h1 .grad{display:inline-block}
 .btn-primary{position:relative;overflow:hidden}
 .btn-primary:after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
 .btn-primary:hover:after{left:130%}
 .btn-ghost{background:#fff}
 .icon-btn{background:#fff;box-shadow:0 4px 14px rgba(15,23,42,.05)}
+.brand{transition:letter-spacing .3s}.brand:hover{letter-spacing:.06em}
 
-/* photo: layered frame instead of floating badges */
-.photo-wrap{width:min(100%,380px)}
-.photo-wrap:after{content:"";position:absolute;right:-26px;bottom:-26px;width:72%;height:72%;z-index:-1;border-radius:32px;
- background-image:radial-gradient(rgba(47,125,246,.55) 1.6px,transparent 1.6px);background-size:16px 16px}
-.photo{box-shadow:0 30px 70px rgba(47,125,246,.22);transform:rotate(1.5deg);transition:transform .5s}
-.photo:hover{transform:rotate(0)}
-.photo img{transform:rotate(-1.5deg) scale(1.02);transition:transform .5s}
-.photo:hover img{transform:none}
-
-/* cards */
-.card:before{background:radial-gradient(380px circle at var(--mx,100%) var(--my,0%),rgba(47,125,246,.13),transparent 60%)}
-.card:after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .45s}
-.card:hover:after{transform:scaleX(1)}
-.card{background:linear-gradient(180deg,#fff,#f6f9ff);box-shadow:0 8px 28px rgba(15,23,42,.05)}
-.idx{position:absolute;top:22px;right:28px;font-size:64px;line-height:1;font-weight:800;letter-spacing:-.05em;color:rgba(47,125,246,.09)}
-.metric{background:linear-gradient(180deg,#fff,#f1f6ff);transition:transform .25s,border-color .25s,box-shadow .25s}
-.metric:hover{transform:translateY(-3px);border-color:rgba(47,125,246,.4);box-shadow:0 10px 22px rgba(47,125,246,.12)}
-.metric strong{font-size:20px}
-.grid .card:nth-child(2).reveal{transition-delay:.12s}
-
-/* publication */
-.pub{position:relative;overflow:hidden;box-shadow:0 8px 28px rgba(15,23,42,.05)}
-.pub:before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,100%) var(--my,0%),rgba(109,92,240,.12),transparent 60%)}
-.pub>*{position:relative}
-.pub-score{box-shadow:0 14px 34px rgba(109,92,240,.14)}
-
-/* education */
-.tl{background:linear-gradient(180deg,#fff,#f6f9ff);box-shadow:inset 4px 0 0 var(--a),0 8px 28px rgba(15,23,42,.05);transition:transform .3s,box-shadow .3s}
-.tl:hover{transform:translateY(-4px);box-shadow:inset 4px 0 0 var(--b),0 18px 40px rgba(47,125,246,.12)}
-
-/* contact */
-.cta{position:relative;overflow:hidden}
-.cta:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(47,125,246,.25) 1.2px,transparent 1.2px);background-size:24px 24px;
- -webkit-mask-image:radial-gradient(ellipse at center,#000 0,transparent 70%);mask-image:radial-gradient(ellipse at center,#000 0,transparent 70%)}
-.cta>*{position:relative}
-.cta .btn-ghost:hover{background:#fff}
-
-/* skills chips */
-.skill-group h4{display:flex;align-items:center;gap:10px}
-.skill-group h4:after{content:"";flex:1;height:1px;background:var(--line)}
-.chips span{box-shadow:0 2px 8px rgba(15,23,42,.04)}
-.chips span:hover{background:rgba(47,125,246,.06)}
-
-
-
-.tl .tl-date{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;white-space:nowrap;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:30px}
-@media(max-width:900px){.tl .tl-date{padding-right:0}}
-
-/* ===== Animation pass ===== */
+/* animation */
 @keyframes gshift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
 @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.85)}to{opacity:1;transform:none}}
@@ -209,52 +159,33 @@ body:before{content:"";position:absolute;top:0;left:0;right:0;height:760px;z-ind
 @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(70px,50px) scale(1.15)}}
 .grad{background-size:220% 220%;animation:gshift 7s ease-in-out infinite}
 .btn-primary.grad{animation:none}
-
-/* ambient background */
 .blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.28;z-index:-1;pointer-events:none;animation:drift 16s ease-in-out infinite alternate}
 .blob-1{width:420px;height:420px;background:#7fb4ff;top:8%;right:-120px}
 .blob-2{width:360px;height:360px;background:#b4a8ff;bottom:6%;left:-120px;animation-delay:-8s}
-.cursor-glow{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;pointer-events:none;z-index:-1;
- background:radial-gradient(circle,rgba(47,125,246,.13),transparent 65%);will-change:transform}
-
-/* hero entrance */
+.cursor-glow{position:fixed;left:0;top:0;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(47,125,246,.13),transparent 65%);will-change:transform}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
 .hero .reveal.visible>*{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
 .hero .reveal.visible>*:nth-child(2){animation-delay:.12s}
 .hero .reveal.visible>*:nth-child(3){animation-delay:.24s}
 .hero .reveal.visible>*:nth-child(4){animation-delay:.36s}
 .hero .reveal.visible>*:nth-child(5){animation-delay:.48s}
 .photo-wrap{animation:bob 6s ease-in-out infinite}
-.photo-wrap:before{animation:gshift 6s ease-in-out infinite;background-size:200% 200%}
-
-/* directional card entrance */
+.photo-wrap:before{animation:gshift 6s ease-in-out infinite}
 .grid .card:first-child.reveal:not(.visible){transform:translate(-40px,26px)}
 .grid .card:nth-child(2).reveal:not(.visible){transform:translate(40px,26px)}
+.grid .card:nth-child(2).reveal{transition-delay:.12s}
 .pub.reveal:not(.visible){transform:translateY(40px) scale(.97)}
 .tl.reveal:not(.visible){transform:translateX(-40px)}
 .cta.reveal:not(.visible){transform:translateY(40px) scale(.97)}
-
-/* 3D tilt on hover (driven by JS variables) */
-.card{transition:transform .25s ease-out,border-color .3s,box-shadow .3s}
-.card:hover{transform:perspective(1000px) translateY(-8px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
-
-/* staggered chips + drawn eyebrow line */
 .reveal .chips span{opacity:0}
 .reveal.visible .chips span{opacity:1;animation:pop .55s cubic-bezier(.2,.8,.2,1) backwards}
-.reveal.visible .chips span:nth-child(1){animation-delay:0.32s}.reveal.visible .chips span:nth-child(2){animation-delay:0.39s}.reveal.visible .chips span:nth-child(3){animation-delay:0.46s}.reveal.visible .chips span:nth-child(4){animation-delay:0.53s}.reveal.visible .chips span:nth-child(5){animation-delay:0.60s}.reveal.visible .chips span:nth-child(6){animation-delay:0.67s}.reveal.visible .chips span:nth-child(7){animation-delay:0.74s}.reveal.visible .chips span:nth-child(8){animation-delay:0.81s}
+.reveal.visible .chips span:nth-child(1){animation-delay:.32s}.reveal.visible .chips span:nth-child(2){animation-delay:.39s}.reveal.visible .chips span:nth-child(3){animation-delay:.46s}.reveal.visible .chips span:nth-child(4){animation-delay:.53s}.reveal.visible .chips span:nth-child(5){animation-delay:.60s}.reveal.visible .chips span:nth-child(6){animation-delay:.67s}.reveal.visible .chips span:nth-child(7){animation-delay:.74s}.reveal.visible .chips span:nth-child(8){animation-delay:.81s}.reveal.visible .chips span:nth-child(n+9){animation-delay:.88s}
 .section-head.visible .eyebrow:before{animation:grow .8s .15s cubic-bezier(.2,.8,.2,1) both}
 .section-head.visible h2{animation:rise .8s .08s both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.reveal .chips span{opacity:1}.blob,.cursor-glow{display:none}}
 
-/* link pills + metrics micro-interactions */
-.pill{position:relative;overflow:hidden}
-.pill:active,.btn:active{transform:scale(.96)}
-.metric strong{display:inline-block;transition:transform .3s}
-.metric:hover strong{transform:scale(1.12)}
-.pub-score:hover{animation:none;transform:translateY(-4px) rotate(-1.5deg);transition:transform .3s}
-.pub-score{transition:transform .3s}
-.brand{transition:letter-spacing .3s}.brand:hover{letter-spacing:.06em}
-@media(prefers-reduced-motion:reduce){.blob,.cursor-glow{display:none}.reveal .chips span{opacity:1}}
-
-/* ===== Dark mode toggle ===== */
+/* theme toggle */
 .theme-toggle{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--text);cursor:pointer;display:grid;place-items:center;transition:border-color .25s,color .25s,transform .35s}
 .theme-toggle:hover{border-color:var(--a);color:var(--a);transform:rotate(18deg)}
 .theme-toggle svg{width:18px;height:18px}
@@ -275,7 +206,7 @@ html[data-theme="dark"] .btn-ghost,html[data-theme="dark"] .icon-btn,html[data-t
 html[data-theme="dark"] .icon-btn{box-shadow:none}
 html[data-theme="dark"] .cta .btn-ghost:hover{background:#0e131d}
 html[data-theme="dark"] .photo img{background:#111725}
-html[data-theme="dark"] .photo{box-shadow:0 30px 70px rgba(77,163,255,.18)}
+html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 18px rgba(77,163,255,.08),0 0 0 44px rgba(77,163,255,.04)}
 html[data-theme="dark"] .chips span{background:#0b1019;color:#c9d1df;box-shadow:none}
 html[data-theme="dark"] .chips span:hover{background:rgba(77,163,255,.08)}
 html[data-theme="dark"] .skill-group h4{color:#7f8ba0}
@@ -293,31 +224,28 @@ html[data-theme="dark"] .footer{color:#6f7b90}
 html[data-theme="dark"] .blob{opacity:.16}
 html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
 
-/* smaller profile photo */
-.photo-wrap{width:min(100%,300px)}
-.photo img{aspect-ratio:1/1.12}
-@media(max-width:560px){.photo-wrap{width:min(78%,250px)}}
-
-/* professional circular portrait */
-@keyframes spin{to{rotate:360deg}}
-.photo-wrap{width:min(100%,300px);aspect-ratio:1;border-radius:50%}
-.photo-wrap:before{border-radius:50%;inset:-6px;opacity:.3}
-.photo-wrap:after{inset:-18px;right:auto;bottom:auto;width:auto;height:auto;border-radius:50%;border:1.5px dashed rgba(47,125,246,.4);background:none;-webkit-mask:none;mask:none;animation:spin 40s linear infinite}
-.photo{height:100%;border-radius:50%;padding:5px;overflow:hidden;transform:none;box-shadow:0 24px 60px rgba(47,125,246,.25)}
-.photo:hover{transform:none}
-.photo img{width:100%;height:100%;aspect-ratio:1;border-radius:50%;object-position:center 15%;transform:none;transition:transform .6s}
-.photo:hover img{transform:scale(1.06)}
-@media(max-width:560px){.photo-wrap{width:min(68%,230px)}}
-.photo-wrap:after{display:none!important}
-
-/* hero balance: slightly larger portrait, soft concentric halos, tighter columns */
-.hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px}
-.hero-text{max-width:600px}
-.photo-wrap{width:min(100%,330px);justify-self:center}
-.photo{box-shadow:0 24px 60px rgba(47,125,246,.25),0 0 0 18px rgba(47,125,246,.07),0 0 0 44px rgba(47,125,246,.035)}
-html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 18px rgba(77,163,255,.08),0 0 0 44px rgba(77,163,255,.04)}
-@media(max-width:900px){.hero{grid-template-columns:1fr}}
-@media(max-width:560px){.photo,html[data-theme="dark"] .photo{box-shadow:0 18px 44px rgba(47,125,246,.22),0 0 0 12px rgba(47,125,246,.07),0 0 0 28px rgba(47,125,246,.035)}}
+/* responsive */
+@media(max-width:900px){
+ .nav-links,.nav-cta{display:none}.menu-btn{display:block}
+ .nav-links.open{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#fff;padding:20px 24px;border-bottom:1px solid var(--line)}
+ .hero{grid-template-columns:1fr;gap:50px;padding-top:40px;min-height:0}
+ .about,.grid{grid-template-columns:1fr;gap:28px}
+ .section{padding:80px 0}
+ .pub{grid-template-columns:1fr;padding:28px}
+ .tl{grid-template-columns:1fr;gap:6px;padding:26px}
+ .tl .tl-date{padding-right:0}
+}
+@media(max-width:560px){
+ .container{width:calc(100% - 28px)}
+ .hero-actions .btn{flex:1;justify-content:center;padding:13px 16px}
+ .hero-socials{margin:0;width:100%}
+ .photo-wrap{width:min(68%,230px)}
+ .photo,html[data-theme="dark"] .photo{box-shadow:0 18px 44px rgba(47,125,246,.22),0 0 0 12px rgba(47,125,246,.07),0 0 0 28px rgba(47,125,246,.035)}
+ .card{padding:26px 22px}.card h3{font-size:22px}
+ .metrics{grid-template-columns:1fr 1fr 1fr;gap:8px}
+ .footer{display:block}.footer div{margin-top:10px}
+ .cta{padding:56px 18px}
+}
 </style>
 <script>try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
@@ -338,10 +266,10 @@ html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 
 <main>
 <section class="hero container" id="home">
 <div class="reveal">
-<span class="status"><i></i> Available for entry-level roles</span>
+<span class="status"><i></i> Looking for an entry-level role</span>
 <h1>Hi, I’m <span class="grad">Balaji K S</span></h1>
-<p class="role">IT Graduate <span>·</span> Python <span>·</span> Machine Learning <span>·</span> Data</p>
-<p class="hero-text">B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication. I build practical, data-driven solutions.</p>
+<p class="role">B.Tech IT Graduate <span>·</span> Python <span>·</span> SQL <span>·</span> Machine Learning</p>
+<p class="hero-text">B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication. Looking for an entry-level role where I can build practical, data-driven solutions and keep growing technically.</p>
 <div class="hero-actions">
 <a class="btn btn-primary" href="assets/docs/Balaji_K_S_Resume.pdf" target="_blank" rel="noopener">Download Resume ↓</a>
 <a class="btn btn-ghost" href="#projects">View Projects</a>
@@ -357,16 +285,16 @@ html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 
 </section>
 
 <section class="section container" id="about">
-<div class="section-head reveal"><p class="eyebrow">ABOUT & SKILLS</p><h2>Turning raw data into <span class="grad">useful insights.</span></h2></div>
+<div class="section-head reveal"><p class="eyebrow">SUMMARY & SKILLS</p><h2>Professional <span class="grad">summary.</span></h2></div>
 <div class="about">
 <div class="reveal">
-<p class="about-lead">I focus on building practical, data-driven solutions — from NLP-based job matching to fraud detection on highly imbalanced data.</p>
-<p class="about-copy">My work includes resume-to-job matching, credit card fraud detection, and a published research paper on disease prediction using machine learning. I’m looking for an entry-level role where I can keep growing technically.</p>
+<p class="about-lead">B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication.</p>
 </div>
 <div class="reveal">
 <div class="skill-group" style="margin-top:0"><h4>PROGRAMMING LANGUAGES</h4><div class="chips"><span>Python</span><span>SQL</span></div></div>
-<div class="skill-group"><h4>LIBRARIES & FRAMEWORKS</h4><div class="chips"><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Matplotlib</span><span>Seaborn</span><span>NLTK</span></div></div>
-<div class="skill-group"><h4>TOOLS & TECHNOLOGIES</h4><div class="chips"><span>Google Colab</span><span>GitHub</span><span>REST APIs</span></div></div>
+<div class="skill-group"><h4>MACHINE LEARNING & NLP</h4><div class="chips"><span>Scikit-learn</span><span>Logistic Regression</span><span>Random Forest</span><span>SVM</span><span>Gradient Boosting</span><span>SMOTE</span><span>SHAP</span><span>TF-IDF</span><span>Sentence-BERT</span></div></div>
+<div class="skill-group"><h4>DATA & VISUALIZATION</h4><div class="chips"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>PyMuPDF</span><span>BeautifulSoup</span></div></div>
+<div class="skill-group"><h4>TOOLS & TECHNOLOGIES</h4><div class="chips"><span>Git</span><span>GitHub</span><span>REST APIs</span><span>Google Colab</span></div></div>
 </div>
 </div>
 </section>
@@ -375,37 +303,35 @@ html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 
 <div class="section-head reveal"><p class="eyebrow">PROJECTS</p><h2>Projects I’ve <span class="grad">worked on.</span></h2></div>
 <div class="grid">
 <article class="card reveal"><span class="idx">01</span>
-<p class="tag">AI · NLP · MACHINE LEARNING</p>
+<p class="tag">SENTENCE-BERT · TF-IDF · PYMUPDF · HIMALAYAS API</p>
 <h3>AI-Powered Resume Analyzer</h3>
-<p class="pb"><b>PROBLEM</b>Candidates struggle to see how well a resume fits real job listings and which skills would improve the match.</p>
-<p class="pb"><b>WHAT I BUILT</b>Fetched and cleaned remote jobs from the Himalayas REST API, extracted skills from resumes (PyMuPDF) and job descriptions, and ranked jobs with Sentence-BERT, TF-IDF cosine similarity and skill coverage.</p>
+<ul class="pts">
+<li>Fetched job listings for user-chosen roles from the Himalayas REST API, cleaned and filtered them, and extracted skills from resumes (PyMuPDF) and job descriptions using a 70+ skill dictionary.</li>
+<li>Ranked jobs with a weighted score of Sentence-BERT similarity (50%), TF-IDF cosine similarity (20%) and skill coverage (30%), and grouped them into Good fit / Almost there / Stretch.</li>
+<li>Built a skill-gap planner that recommends the top 3 skills to learn, showing how many more jobs each one unlocks.</li>
+</ul>
 <div class="metrics">
-<div class="metric"><strong class="grad" data-to="3">0</strong><small>Fit tiers: Good fit / Almost there / Stretch</small></div>
-<div class="metric"><strong class="grad">Top 3</strong><small>Skills to learn, ranked</small></div>
-<div class="metric"><strong class="grad" data-to="2">0</strong><small>Models: SBERT + TF-IDF</small></div>
+<div class="metric"><strong class="grad" data-to="70" data-suf="+">0</strong><small>Skill dictionary</small></div>
+<div class="metric"><strong class="grad">50/20/30</strong><small>SBERT / TF-IDF / skills</small></div>
+<div class="metric"><strong class="grad">Top 3</strong><small>Skills to learn</small></div>
 </div>
-<div class="chips"><span>TF-IDF</span><span>Sentence-BERT</span><span>Cosine Similarity</span><span>PyMuPDF</span><span>Himalayas API</span></div>
-<div class="links">
-<a class="pill" href="https://github.com/k-s-balaji/AI_Powered_Resume_Analyzer" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-<a class="pill" href="https://colab.research.google.com/github/k-s-balaji/AI_Powered_Resume_Analyzer/" target="_blank" rel="noopener noreferrer">Open in Colab ↗</a>
-</div>
+<div class="links"><a class="pill" href="https://github.com/k-s-balaji/AI_Powered_Resume_Analyzer" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
 </article>
 
 <article class="card reveal"><span class="idx">02</span>
-<p class="tag">PYTHON · MACHINE LEARNING · FRAUD DETECTION</p>
+<p class="tag">RANDOM FOREST · SMOTE · SHAP</p>
 <h3>Credit Card Fraud Detection</h3>
-<p class="pb"><b>PROBLEM</b>Only 492 frauds among 284,807 transactions — a severe class-imbalance challenge.</p>
-<p class="pb"><b>WHAT I BUILT</b>Applied SMOTE to the training data, compared Logistic Regression with Random Forest, tuned the forest with RandomizedSearchCV, and explained predictions with SHAP.</p>
+<ul class="pts">
+<li>Handled severe class imbalance (492 frauds in 284,807 transactions) by applying SMOTE to the training data only, avoiding data leakage.</li>
+<li>Compared Logistic Regression and Random Forest, tuning the forest with RandomizedSearchCV to optimize PR-AUC.</li>
+<li>Achieved PR-AUC 0.8733 and ROC-AUC 0.9699 with the optimized Random Forest, and used SHAP to explain its predictions.</li>
+</ul>
 <div class="metrics">
 <div class="metric"><strong class="grad" data-to="0.8733" data-dec="4">0</strong><small>PR-AUC</small></div>
 <div class="metric"><strong class="grad" data-to="0.9699" data-dec="4">0</strong><small>ROC-AUC</small></div>
-<div class="metric"><strong class="grad" data-to="0.17" data-dec="2" data-suf="%">0</strong><small>Fraud share of data</small></div>
+<div class="metric"><strong class="grad" data-to="492">0</strong><small>Frauds in 284,807</small></div>
 </div>
-<div class="chips"><span>Logistic Regression</span><span>Random Forest</span><span>SMOTE</span><span>imbalanced-learn</span><span>SHAP</span></div>
-<div class="links">
-<a class="pill" href="https://github.com/k-s-balaji/Credit_Card_Fraud_Detection" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-<a class="pill" href="https://colab.research.google.com/github/k-s-balaji/Credit_Card_Fraud_Detection/" target="_blank" rel="noopener noreferrer">Open in Colab ↗</a>
-</div>
+<div class="links"><a class="pill" href="https://github.com/k-s-balaji/Credit_Card_Fraud_Detection" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
 </article>
 </div>
 </section>
@@ -413,15 +339,13 @@ html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 
 <section class="section container" id="publication">
 <div class="section-head reveal"><p class="eyebrow">PUBLICATION</p><h2>Research & <span class="grad">publication.</span></h2></div>
 <article class="pub reveal">
-<div class="pub-score"><strong class="grad" data-to="98.42" data-dec="2" data-suf="%">0</strong><small>Random Forest accuracy</small></div>
+<div class="pub-score"><strong class="grad" data-to="50">0</strong><small>Diseases</small></div>
 <div>
-<p class="tag" style="color:#6d5cf0">IEEE ICCRTEE 2025</p>
+<p class="tag" style="color:#6d5cf0">IEEE ICCRTEE 2025 · PUBLISHED RESEARCH PAPER (TEAM OF 4)</p>
 <h3>MyMedAdvisor Using Machine Learning</h3>
-<p>Contributed to the development and implementation of Random Forest, Support Vector Machine (SVM) and Gradient Boosting classifiers for disease prediction, and compared them using accuracy, precision, recall and F1-score.</p>
+<p>Built and trained Random Forest, Support Vector Machine (SVM), and Gradient Boosting classifiers on a 70/30 train-test split for symptom-based disease prediction across 50 diseases and 620 symptom features.</p>
 <div class="links" style="border:0;padding-top:0">
-<a class="pill" href="https://ieeexplore.ieee.org/document/11053111" target="_blank" rel="noopener noreferrer">IEEE Paper ↗</a>
 <a class="pill" href="https://github.com/k-s-balaji/MyMedAdvisor" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-<a class="pill" href="https://colab.research.google.com/github/k-s-balaji/MyMedAdvisor/blob/main/MyMedAdvisor_Final.ipynb" target="_blank" rel="noopener noreferrer">Open in Colab ↗</a>
 </div>
 </div>
 </article>
@@ -435,8 +359,7 @@ html[data-theme="dark"] .photo{box-shadow:0 24px 60px rgba(77,163,255,.2),0 0 0 
 <section class="section container" id="contact" style="padding-top:40px">
 <div class="cta reveal">
 <p class="eyebrow">CONTACT</p>
-<h2>Let’s build something <span class="grad">together.</span></h2>
-<p>Open to entry-level opportunities where I can apply Python, SQL and machine learning to build practical, data-driven solutions.</p>
+<h2>Get in <span class="grad">touch.</span></h2>
 <div class="cta-actions">
 <a class="btn btn-primary" href="mailto:balajiks.offl.2005@gmail.com">✉ balajiks.offl.2005@gmail.com</a>
 <a class="btn btn-ghost" href="tel:+917826834346">☎ +91 78268 34346</a>
@@ -502,10 +425,7 @@ if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
  });
 })();
 
-/* ===== GoatCounter visit tracking =====
-   1) Sign up free at https://www.goatcounter.com  and choose a site code (e.g. "balajiks")
-   2) Paste that code below.  Visits AND clicks on Resume / GitHub / Colab / Paper / contact links are counted.
-   Nothing is tracked while the code is still "YOUR-CODE". */
+/* GoatCounter visit + click tracking */
 const GOATCOUNTER_CODE="balajiks";
 if(GOATCOUNTER_CODE!=="YOUR-CODE"){
  document.querySelectorAll("a[href]").forEach(a=>{
