@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-<meta name="description" content="Balaji K S — B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication."/>
+<meta name="description" content="Balaji K S — B.Tech IT graduate with a strong technical foundation and experience in developing intelligent, data-driven solutions, backed by practical projects and an IEEE publication."/>
 <title>Balaji K S — B.Tech IT Graduate</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
@@ -269,7 +269,7 @@ html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
 <span class="status"><i></i> Looking for an entry-level role</span>
 <h1>Hi, I’m <span class="grad">Balaji K S</span></h1>
 <p class="role">B.Tech IT Graduate <span>·</span> Python <span>·</span> SQL <span>·</span> Machine Learning</p>
-<p class="hero-text">B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication. Looking for an entry-level role where I can build practical, data-driven solutions and keep growing technically.</p>
+<p class="hero-text">B.Tech IT graduate with a strong technical foundation and experience in developing intelligent, data-driven solutions, backed by practical projects and an IEEE publication. Seeking an entry-level role where I can build and deploy real-world applications while continuously expanding my technical expertise.</p>
 <div class="hero-actions">
 <a class="btn btn-primary" href="assets/docs/Balaji_K_S_Resume.pdf" target="_blank" rel="noopener">Download Resume ↓</a>
 <a class="btn btn-ghost" href="#projects">View Projects</a>
@@ -288,13 +288,14 @@ html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
 <div class="section-head reveal"><p class="eyebrow">SUMMARY & SKILLS</p><h2>Professional <span class="grad">summary.</span></h2></div>
 <div class="about">
 <div class="reveal">
-<p class="about-lead">B.Tech IT graduate with a foundation in Python, SQL and machine learning, backed by applied projects and an IEEE publication.</p>
+<p class="about-lead">B.Tech IT graduate with a strong technical foundation and experience in developing intelligent, data-driven solutions, backed by practical projects and an IEEE publication.</p>
 </div>
 <div class="reveal">
 <div class="skill-group" style="margin-top:0"><h4>PROGRAMMING LANGUAGES</h4><div class="chips"><span>Python</span><span>SQL</span></div></div>
-<div class="skill-group"><h4>MACHINE LEARNING & NLP</h4><div class="chips"><span>Scikit-learn</span><span>Logistic Regression</span><span>Random Forest</span><span>SVM</span><span>Gradient Boosting</span><span>SMOTE</span><span>SHAP</span><span>TF-IDF</span><span>Sentence-BERT</span></div></div>
-<div class="skill-group"><h4>DATA & VISUALIZATION</h4><div class="chips"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>PyMuPDF</span><span>BeautifulSoup</span></div></div>
-<div class="skill-group"><h4>TOOLS & TECHNOLOGIES</h4><div class="chips"><span>Git</span><span>GitHub</span><span>REST APIs</span><span>Google Colab</span></div></div>
+<div class="skill-group"><h4>MACHINE LEARNING & NLP</h4><div class="chips"><span>Scikit-learn</span><span>PyTorch</span><span>Hugging Face Transformers</span></div></div>
+<div class="skill-group"><h4>DATA ANALYSIS & VISUALIZATION</h4><div class="chips"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div></div>
+<div class="skill-group"><h4>BACKEND & DATABASE</h4><div class="chips"><span>FastAPI</span><span>REST APIs</span><span>SQLite</span></div></div>
+<div class="skill-group"><h4>TOOLS & FRAMEWORKS</h4><div class="chips"><span>Streamlit</span><span>Docker</span><span>Git</span><span>GitHub</span><span>Pytest</span></div></div>
 </div>
 </div>
 </section>
@@ -303,20 +304,19 @@ html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
 <div class="section-head reveal"><p class="eyebrow">PROJECTS</p><h2>Projects I’ve <span class="grad">worked on.</span></h2></div>
 <div class="grid">
 <article class="card reveal"><span class="idx">01</span>
-<p class="tag">SENTENCE-BERT · TF-IDF · PYMUPDF · HIMALAYAS API</p>
-<h3>AI-Powered Resume Analyzer</h3>
+<p class="tag">FASTAPI · HUGGING FACE · PYTORCH · SQLITE · STREAMLIT · DOCKER</p>
+<h3>CareerLens: A Resume-Based Job Finder</h3>
 <ul class="pts">
-<li>Fetched job listings for user-chosen roles from the Himalayas REST API, cleaned and filtered them, and extracted skills from resumes (PyMuPDF) and job descriptions using a 70+ skill dictionary.</li>
-<li>Ranked jobs with a weighted score of Sentence-BERT similarity (50%), TF-IDF cosine similarity (20%) and skill coverage (30%), and grouped them into Good fit / Almost there / Stretch.</li>
-<li>Built a skill-gap planner that recommends the top 3 skills to learn, showing how many more jobs each one unlocks.</li>
+<li>Engineered a FastAPI backend and Streamlit interface to parse PDF/TXT resumes using PyMuPDF and fetch live jobs via the Himalayas API, with SQLite caching and embedding storage.</li>
+<li>Built a hybrid matching pipeline combining Sentence-BERT (50%), TF-IDF (20%) and skill coverage (30%) to find the top 50 job matches, then grouped all jobs into Apply Now, Quick Upskill and Long-Term Target.</li>
+<li>Built a skill-gap analyzer and personalized learning planner to identify missing skills, prioritize learning and recommend suitable roles, supported by Pytest testing and Docker containerization.</li>
 </ul>
 <div class="metrics">
-<div class="metric"><strong class="grad" data-to="70" data-suf="+">0</strong><small>Skill dictionary</small></div>
 <div class="metric"><strong class="grad">50/20/30</strong><small>SBERT / TF-IDF / skills</small></div>
-<div class="metric"><strong class="grad">Top 3</strong><small>Skills to learn</small></div>
+<div class="metric"><strong class="grad" data-to="50">0</strong><small>Top job matches</small></div>
+<div class="metric"><strong class="grad">3</strong><small>Fit groups</small></div>
 </div>
-<div class="links"><a class="pill" href="https://github.com/k-s-balaji/AI_Powered_Resume_Analyzer" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-<a class="pill" href="https://colab.research.google.com/github/k-s-balaji/AI_Powered_Resume_Analyzer/blob/main/AI_Powered_Resume_Analyzer.ipynb" target="_blank" rel="noopener noreferrer">Open in Colab ↗</a></div>
+<div class="links"><a class="pill" href="https://github.com/k-s-balaji/CareerLens" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
 </article>
 
 <article class="card reveal"><span class="idx">02</span>
