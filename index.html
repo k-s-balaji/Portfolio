@@ -291,12 +291,11 @@ html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
 <p class="about-lead">B.Tech Information Technology graduate with hands-on experience in machine learning, from model training to model deployment, backed by an IEEE-published research paper. Skilled in building practical, end-to-end AI applications and seeking AI/ML engineering roles to create real-world systems.</p>
 </div>
 <div class="reveal">
-<div class="skill-group" style="margin-top:0"><h4>PROGRAMMING LANGUAGES</h4><div class="chips"><span>Python</span><span>SQL</span></div></div>
-<div class="skill-group"><h4>MACHINE LEARNING & NLP</h4><div class="chips"><span>Scikit-learn</span><span>PyTorch</span><span>Hugging Face Transformers</span></div></div>
-<div class="skill-group"><h4>LLMS & GENERATIVE AI</h4><div class="chips"><span>LLMs</span><span>Generative AI</span><span>RAG</span><span>Embeddings</span><span>LangChain</span><span>NLP</span></div></div>
-<div class="skill-group"><h4>DATA ANALYSIS & VISUALIZATION</h4><div class="chips"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div></div>
-<div class="skill-group"><h4>BACKEND & DATABASE</h4><div class="chips"><span>FastAPI</span><span>REST APIs</span><span>ChromaDB</span><span>SQLite</span></div></div>
-<div class="skill-group"><h4>TOOLS & FRAMEWORKS</h4><div class="chips"><span>Streamlit</span><span>Docker</span><span>Git</span><span>GitHub</span><span>Pytest</span></div></div>
+<div class="skill-group" style="margin-top:0"><h4>LANGUAGES</h4><div class="chips"><span>Python</span><span>SQL</span></div></div>
+<div class="skill-group"><h4>LLMS & GENERATIVE AI</h4><div class="chips"><span>LangChain</span><span>Hugging Face</span><span>RAG</span><span>Embeddings</span><span>NLP</span></div></div>
+<div class="skill-group"><h4>MACHINE LEARNING & DEEP LEARNING</h4><div class="chips"><span>PyTorch</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span></div></div>
+<div class="skill-group"><h4>BACKEND & DATABASES</h4><div class="chips"><span>FastAPI</span><span>REST APIs</span><span>ChromaDB</span><span>SQLite</span></div></div>
+<div class="skill-group"><h4>TOOLS & DEPLOYMENT</h4><div class="chips"><span>Docker</span><span>Git/GitHub</span><span>Streamlit</span></div></div>
 </div>
 </div>
 </section>
@@ -308,38 +307,41 @@ html[data-theme="dark"] ::selection{background:rgba(77,163,255,.35)}
 <p class="tag">LANGCHAIN · CHROMADB · FASTAPI · STREAMLIT · GEMINI API</p>
 <h3>CiteDock: Multi-PDF RAG Assistant</h3>
 <ul class="pts">
-<li>Built a multi-PDF assistant (PyMuPDF) combining Sentence-Transformers embeddings in a vector database with keyword ranking (RRF) for hybrid search and page-level citations.</li>
-<li>Applied prompt engineering to ground Gemini API answers in retrieved text and rewrite follow-up questions, then deployed the live app, covered by 71 Pytest unit tests.</li>
+<li>Built a multi-PDF assistant (PyMuPDF) with overlapping chunks, semantic search over Sentence-Transformers embeddings in a vector database, and keyword ranking (RRF) for hybrid search with page-level citations.</li>
+<li>Evaluated retrieval on a 20-question labelled test over 2 research papers: the correct page was in the top 8 results for 19/20 questions with hybrid search.</li>
+<li>Applied prompt engineering to ground Gemini API answers in retrieved text and rewrite follow-up questions, then deployed the live app, covered by 14 Pytest unit tests.</li>
 </ul>
 <div class="metrics">
-<div class="metric"><strong class="grad" data-to="71">0</strong><small>Pytest unit tests</small></div>
-<div class="metric"><strong class="grad">Hybrid</strong><small>Vector + keyword (RRF)</small></div>
+<div class="metric"><strong class="grad" data-to="19" data-suf="/20">0</strong><small>Correct page in top 8</small></div>
+<div class="metric"><strong class="grad" data-to="14">0</strong><small>Pytest unit tests</small></div>
 <div class="metric"><strong class="grad">Live</strong><small>Deployed app</small></div>
 </div>
 <div class="links"><a class="pill" href="https://citedock.streamlit.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a><a class="pill" href="https://github.com/k-s-balaji/CiteDock" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
 </article>
 
 <article class="card reveal"><span class="idx">02</span>
-<p class="tag">FASTAPI · STREAMLIT · PYTORCH · TRANSFORMERS · SQLITE · DOCKER</p>
+<p class="tag">FASTAPI · STREAMLIT · PYTORCH · TRANSFORMERS · SCIKIT-LEARN · PYMUPDF · SQLITE · DOCKER</p>
 <h3>CareerLens: A Resume-Based Job Finder</h3>
 <ul class="pts">
-<li>Ranked live remote jobs from the Himalayas API against PDF/TXT resumes by blending Sentence-BERT similarity (50%), TF-IDF (20%), and skill coverage (30%) into one score.</li>
-<li>Surfaced skill gaps across the top 50 matches and cut repeat API calls with a 24-hour cache, backed by 200+ Pytest tests.</li>
+<li>Ranked live remote jobs from the Himalayas API by blending Sentence-BERT similarity (50%), TF-IDF (20%), and skill coverage (30%), evaluated on 3 resumes with Precision@5 0.67 vs 0.49 random.</li>
+<li>Parsed PDF/TXT resumes with PyMuPDF, surfaced skill gaps across the top 50 matches, and grouped jobs into Apply Now / Quick Upskill / Long-Term targets.</li>
+<li>Cut repeat API calls with a 24-hour SQLite cache, backed by 14 Pytest tests and Docker containerization.</li>
 </ul>
 <div class="metrics">
 <div class="metric"><strong class="grad">50/20/30</strong><small>SBERT / TF-IDF / skills</small></div>
-<div class="metric"><strong class="grad" data-to="50">0</strong><small>Top job matches</small></div>
-<div class="metric"><strong class="grad" data-to="200" data-suf="+">0</strong><small>Pytest tests</small></div>
+<div class="metric"><strong class="grad">0.67</strong><small>Precision@5 (vs 0.49 random)</small></div>
+<div class="metric"><strong class="grad" data-to="14">0</strong><small>Pytest tests</small></div>
 </div>
 <div class="links"><a class="pill" href="https://github.com/k-s-balaji/CareerLens" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
 </article>
 
 <article class="card reveal"><span class="idx">03</span>
 <p class="tag">SCIKIT-LEARN · XGBOOST · LIGHTGBM · SMOTE · SHAP</p>
-<h3>Credit Card Fraud Detection</h3>
+<h3>FraudShield: Credit Card Fraud Detection</h3>
 <ul class="pts">
-<li>Built a leak-free 5-fold CV pipeline on 473 frauds in 283,726 transactions for model evaluation of Logistic Regression, Random Forest, XGBoost, and LightGBM with SMOTE or class weighting.</li>
-<li>Achieved 0.817 PR-AUC, 0.968 ROC-AUC, 91% precision, and 75% recall on a held-out test set after hyperparameter tuning (RandomizedSearchCV) and an out-of-fold threshold, explained with SHAP.</li>
+<li>Built a leak-free 5-fold stratified cross-validation pipeline on 473 frauds in 283,726 transactions for model evaluation of Logistic Regression, Random Forest, XGBoost, and LightGBM with SMOTE or class weighting.</li>
+<li>Achieved 0.817 PR-AUC, 0.968 ROC-AUC, 91% precision, and 75% recall on a held-out test set after hyperparameter tuning (RandomizedSearchCV) and an out-of-fold threshold.</li>
+<li>Explained predictions with SHAP and visualized results with Matplotlib and Seaborn.</li>
 </ul>
 <div class="metrics">
 <div class="metric"><strong class="grad" data-to="0.817" data-dec="3">0</strong><small>PR-AUC</small></div>
